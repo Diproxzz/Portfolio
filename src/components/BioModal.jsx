@@ -79,7 +79,7 @@ export default function BioModal({ isOpen, onClose }) {
                 <div className="relative w-44 h-56 sm:w-52 sm:h-64 rounded-2xl bg-slate-900 border-2 border-cyan-500/50 p-1 overflow-hidden shadow-2xl group">
                   {!avatarError ? (
                     <img
-                      src="/profile.png"
+                      src="./profile.png"
                       alt="Dipro Chowdhury"
                       onError={() => setAvatarError(true)}
                       className="w-full h-full object-cover object-top rounded-xl group-hover:scale-105 transition-transform duration-500"

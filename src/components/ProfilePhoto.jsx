@@ -7,7 +7,7 @@ import AILogoEmblem from './AILogoEmblem';
  * Renders Dipro Chowdhury's portrait image with proper orientation framing,
  * responsive aspect ratio, glowing tech border aura, and click-to-open Bio Modal.
  */
-export default function ProfilePhoto({ imageSrc = '/profile.png', onClickBio }) {
+export default function ProfilePhoto({ imageSrc = './profile.png', onClickBio }) {
   const [imgError, setImgError] = useState(false);
 
   return (

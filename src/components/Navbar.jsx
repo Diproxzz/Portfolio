@@ -93,7 +93,7 @@ export default function Navbar() {
             {!avatarError ? (
               <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-md shadow-cyan-500/20 overflow-hidden">
                 <img
-                  src="/profile.png"
+                  src="./profile.png"
                   alt="Dipro Chowdhury"
                   onError={() => setAvatarError(true)}
                   className="w-full h-full object-cover object-top rounded-[9px]"

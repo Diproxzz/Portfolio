@@ -19,7 +19,7 @@ const certsAndAchievements = [
       'IBM Watsonx & Generative AI Model Integration',
       'Building & Deploying Generative AI Solutions'
     ],
-    image: '/certificates/ibm-generative-ai.jpg',
+    image: './certificates/ibm-generative-ai.jpg',
     verifyUrl: 'https://coursera.org/verify/XX4PDPMP9I7Y',
     icon: Boxes,
     color: 'border-cyan-400/60 text-cyan-300',
@@ -43,7 +43,7 @@ const certsAndAchievements = [
       'AI for Data Analysis',
       'AI for App Building'
     ],
-    image: '/certificates/google-ai.jpg',
+    image: './certificates/google-ai.jpg',
     verifyUrl: 'https://coursera.org/verify/professional-cert/IPDOYARO63GI',
     icon: Bot,
     color: 'border-cyan-400/60 text-cyan-300',
@@ -69,7 +69,7 @@ const certsAndAchievements = [
       'Google Data Analytics Capstone Case Study',
       'Accelerate Your Job Search with AI'
     ],
-    image: '/certificates/google-data-analytics.jpg',
+    image: './certificates/google-data-analytics.jpg',
     verifyUrl: 'https://coursera.org/verify/professional-cert/D46GCUVQC1I0',
     icon: Database,
     color: 'border-blue-400/60 text-blue-300',
@@ -89,7 +89,7 @@ const certsAndAchievements = [
       'ChatGPT System Instructions & Personas',
       'LLM Workflow Integration & Reasoning Controls'
     ],
-    image: '/certificates/vanderbilt-prompt-engineering.jpg',
+    image: './certificates/vanderbilt-prompt-engineering.jpg',
     verifyUrl: 'https://coursera.org/verify/2BBC9KK45DQH',
     icon: Terminal,
     color: 'border-amber-400/60 text-amber-300',
@@ -110,11 +110,11 @@ const certsAndAchievements = [
       'Internship & Project Letter (Movie Recommendation System)',
       'Python Data Science Stack (NumPy, Pandas, Scikit-Learn)'
     ],
-    image: '/certificates/ardent-training.jpg',
+    image: './certificates/ardent-training.jpg',
     images: [
-      { src: '/certificates/ardent-training.jpg', label: '1. Industrial Training Certificate' },
-      { src: '/certificates/ardent-internship.jpg', label: '2. Industrial Internship Certificate' },
-      { src: '/certificates/ardent-letter.jpg', label: '3. Internship & Project Letter' }
+      { src: './certificates/ardent-training.jpg', label: '1. Industrial Training Certificate' },
+      { src: './certificates/ardent-internship.jpg', label: '2. Industrial Internship Certificate' },
+      { src: './certificates/ardent-letter.jpg', label: '3. Internship & Project Letter' }
     ],
     verifyUrl: null,
     icon: Cpu,
@@ -131,7 +131,7 @@ const certsAndAchievements = [
     date: 'Apr 14, 2023',
     description: 'Validated mastery representing approximately 300 hours of work in modern HTML5, CSS3, Flexbox, Grid, Responsive Layout Design, and Web Accessibility standards.',
     courses: ['HTML5 & Modern CSS3', 'Flexbox & CSS Grid Layouts', 'Responsive Web Design Patterns', 'Web Accessibility Standards'],
-    image: '/certificates/freecodecamp-web.jpg',
+    image: './certificates/freecodecamp-web.jpg',
     verifyUrl: 'https://freecodecamp.org/certification/fcc316b50fe-fcdb-4a17-be52-2047642ffd9a/responsive-web-design',
     icon: Layout,
     color: 'border-emerald-400/60 text-emerald-300',
@@ -147,7 +147,7 @@ const certsAndAchievements = [
     date: 'Sep 21, 2023',
     description: 'Awarded for participating in the Smart India Hackathon (SIH 2023) Internal Hackathon held at FIEM, prototyping innovative software solutions under strict time constraints.',
     courses: ['Hackathon Prototyping', 'Software System Architecture', 'Rapid Solution Pitching'],
-    image: '/certificates/sih-hackathon.jpg',
+    image: './certificates/sih-hackathon.jpg',
     verifyUrl: null,
     icon: Trophy,
     color: 'border-purple-400/60 text-purple-300',

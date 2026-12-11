@@ -64,7 +64,7 @@ export default function Hero() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className="lg:col-span-5 flex flex-col items-center order-1 lg:order-2"
           >
-            <ProfilePhoto imageSrc="/profile.png" onClickBio={() => setBioOpen(true)} />
+            <ProfilePhoto imageSrc="./profile.png" onClickBio={() => setBioOpen(true)} />
           </motion.div>
 
           {/* Right / Text Column: Hero Content */}

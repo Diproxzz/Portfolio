@@ -97,7 +97,7 @@ export default function ResumeModal({ isOpen, onClose }) {
               <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-slate-900 border-2 border-cyan-500/40 p-0.5 overflow-hidden shadow-lg shrink-0">
                 {!avatarError ? (
                   <img
-                    src="/profile.png"
+                    src="./profile.png"
                     alt="Dipro Chowdhury"
                     onError={() => setAvatarError(true)}
                     className="w-full h-full object-cover object-top rounded-xl"
