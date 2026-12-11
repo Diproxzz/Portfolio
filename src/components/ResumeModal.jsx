@@ -143,6 +143,14 @@ export default function ResumeModal({ isOpen, onClose }) {
                   <p className="text-slate-400 text-[11px] mt-0.5">Vanderbilt University CS Dept. (Jun 2026)</p>
                 </div>
                 <div className="p-3 bg-[#080c14]/50 border border-slate-800 rounded-xl">
+                  <h4 className="font-bold text-white">Playwright JS/TS Automation Testing</h4>
+                  <p className="text-slate-400 text-[11px] mt-0.5">Udemy (Rahul Shetty) • 24 Hours (Jan 2026)</p>
+                </div>
+                <div className="p-3 bg-[#080c14]/50 border border-slate-800 rounded-xl">
+                  <h4 className="font-bold text-white">Advanced Selenium WebDriver with Java & TestNG</h4>
+                  <p className="text-slate-400 text-[11px] mt-0.5">Udemy (Dmitry Shyshkin) • 4.5 Hours (Dec 2025)</p>
+                </div>
+                <div className="p-3 bg-[#080c14]/50 border border-slate-800 rounded-xl">
                   <h4 className="font-bold text-white">AI & Machine Learning Industrial Internship</h4>
                   <p className="text-slate-400 text-[11px] mt-0.5">Ardent Computech • Movie Recommendation System (Sep 2023)</p>
                 </div>

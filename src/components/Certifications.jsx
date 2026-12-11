@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Award, CheckCircle2, Trophy, ExternalLink, Eye, Bot, Database, Terminal, Cpu, Layout, Boxes } from 'lucide-react';
+import { Award, CheckCircle2, Trophy, ExternalLink, Eye, Bot, Database, Terminal, Cpu, Layout, Boxes, TestTube2 } from 'lucide-react';
 import CertificateModal from './CertificateModal';
 
 const certsAndAchievements = [
@@ -122,6 +122,46 @@ const certsAndAchievements = [
     badge: '3 Verified Documents'
   },
   {
+    id: 'udemy-playwright',
+    title: 'Playwright JS/TS Automation Testing from Scratch & Framework',
+    issuer: 'Udemy (Rahul Shetty Academy)',
+    platform: 'Udemy',
+    type: 'Course Certificate',
+    category: 'Test Automation',
+    date: 'Jan 22, 2026',
+    description: '24-hour intensive hands-on certification covering end-to-end Playwright automation with JavaScript/TypeScript, Page Object Model, API testing, and CI/CD framework design.',
+    courses: [
+      'Playwright Core & Async Architecture (JS/TS)',
+      'Page Object Model & Data-Driven Frameworks',
+      'API Interception, Mocking & Visual Testing'
+    ],
+    image: './certificates/udemy-playwright-js-ts.jpg',
+    verifyUrl: 'https://ude.my/UC-d9656c7e-941c-4a9c-a713-38fd2b7bd0f2',
+    icon: TestTube2,
+    color: 'border-purple-400/60 text-purple-300',
+    badge: '24 Hours • Framework'
+  },
+  {
+    id: 'udemy-selenium',
+    title: 'Advanced Selenium WebDriver with Java and TestNG',
+    issuer: 'Udemy (Dmitry Shyshkin)',
+    platform: 'Udemy',
+    type: 'Course Certificate',
+    category: 'Test Automation',
+    date: 'Dec 24, 2025',
+    description: 'Mastered advanced Selenium WebDriver automation patterns in Java, TestNG suite orchestration, cross-browser execution, and resilient locator strategies.',
+    courses: [
+      'Advanced Selenium WebDriver & Java Patterns',
+      'TestNG Annotations, Assertions & Parallel Runs',
+      'Synchronization, Waits & Framework Optimization'
+    ],
+    image: './certificates/udemy-selenium-java.jpg',
+    verifyUrl: 'https://ude.my/UC-36a70c57-ff14-40af-a5c8-adc198e03ae3',
+    icon: TestTube2,
+    color: 'border-indigo-400/60 text-indigo-300',
+    badge: '4.5 Hours • Selenium'
+  },
+  {
     id: 'freecodecamp-web',
     title: 'Responsive Web Design Certification',
     issuer: 'freeCodeCamp',
@@ -178,7 +218,7 @@ export default function Certifications() {
             Certifications & <span className="gradient-text-cyan">Credentials</span>
           </h2>
           <p className="mt-3 text-slate-300 text-base leading-relaxed">
-            Verified industry certifications from IBM, Google, Vanderbilt University, Ardent Computech, freeCodeCamp, and SIH Hackathon.
+            Verified industry certifications from IBM, Google, Vanderbilt University, Udemy, Ardent Computech, freeCodeCamp, and SIH Hackathon.
           </p>
         </motion.div>
 

@@ -75,6 +75,7 @@ const skillCategories = [
     borderColor: 'border-purple-500/30',
     skills: [
       { name: 'Selenium WebDriver', tag: 'UI Automation', level: 'Industry Experience' },
+      { name: 'Playwright (JS/TS)', tag: 'E2E & API Testing', level: 'Certified' },
       { name: 'Cucumber (BDD)', tag: 'Gherkin / Agile', level: 'Industry Experience' },
       { name: 'TestNG', tag: 'Test Framework', level: 'Proficient' },
       { name: 'Maven', tag: 'Build Tool', level: 'Proficient' },

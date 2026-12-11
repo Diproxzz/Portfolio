@@ -78,6 +78,8 @@ const DIPRO_KNOWLEDGE = {
     "Google AI Professional Certificate (7 Courses)",
     "Google Data Analytics Professional Certificate (9 Courses)",
     "Prompt Engineering for ChatGPT (Vanderbilt University CS Dept.)",
+    "Playwright JS/TS Automation Testing from Scratch & Framework (Udemy • 24 Hours)",
+    "Advanced Selenium WebDriver with Java and TestNG (Udemy • 4.5 Hours)",
     "AI & ML Industrial Internship (Ardent Computech Pvt. Ltd. - 3 Verified Certificates)",
     "Responsive Web Design (freeCodeCamp - 300 Hours Verified)",
     "Smart India Hackathon (SIH 2023) Participant (FIEM)"
@@ -182,6 +184,8 @@ function generateBotResponse(userInput) {
     query.includes('certif') ||
     query.includes('course') ||
     query.includes('ibm') ||
+    query.includes('udemy') ||
+    query.includes('playwright') ||
     query.includes('google') ||
     query.includes('vanderbilt') ||
     query.includes('ardent') ||
@@ -196,6 +200,8 @@ function generateBotResponse(userInput) {
       `• **Google AI Professional Certificate:** 7-Course Specialization covering AI Fundamentals, Brainstorming, Research, Data Analysis, and App Building.\n` +
       `• **Google Data Analytics Professional Certificate:** 9-Course Specialization covering Python, SQL, Tableau, R, and Data Pipelines.\n` +
       `• **Prompt Engineering for ChatGPT:** Authorized by Vanderbilt University CS Department (Dr. Jules White).\n` +
+      `• **Playwright JS/TS Automation Testing & Framework:** Udemy (Rahul Shetty Academy, 24 Hours, Jan 2026).\n` +
+      `• **Advanced Selenium WebDriver with Java & TestNG:** Udemy (Dmitry Shyshkin, 4.5 Hours, Dec 2025).\n` +
       `• **AI & ML Industrial Internship:** Ardent Computech Pvt. Ltd. (3 Verified Certificates for Industrial Training, Internship & Project Letter).\n` +
       `• **Responsive Web Design:** freeCodeCamp (300 Hours Verified).\n` +
       `• **Smart India Hackathon (SIH 2023):** FIEM Internal Hackathon Participant.`
